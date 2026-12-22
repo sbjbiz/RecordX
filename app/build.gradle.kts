@@ -8,7 +8,9 @@ plugins {
 
 configure<ApplicationExtension> {
     namespace = "com.sbjbiz.recordx"
-    compileSdk = 37
+    compileSdk {
+        version = release(37) { minorApiLevel = 1 }
+    }
 
     // Set by the release workflow; without them the build is unsigned.
     val keystorePath = System.getenv("RX_KEYSTORE")

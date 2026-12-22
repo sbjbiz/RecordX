@@ -14,5 +14,6 @@ runs:
     - name: Install the SDK
       shell: bash
       run: |
-        sdkmanager --install "platforms;android-37.0" || sdkmanager --install "platforms;android-37"
-        sdkmanager --install "build-tools;36.0.0"
+        for p in "platforms;android-37.1" "build-tools;36.0.0"; do
+          sdkmanager --install "$p" > sdk.log 2>&1 || { echo "::error::$p: $(tail -c 600 sdk.log | tr '\n' ' ')"; exit 1; }
+        done

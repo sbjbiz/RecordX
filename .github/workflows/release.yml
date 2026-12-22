@@ -50,6 +50,7 @@ jobs:
             grep -E '^e: |error:|FAILURE|What went wrong' -A3 build.log | head -40 | while IFS= read -r line; do
               echo "::error::$line"
             done
+            grep -qE '^e: |FAILURE' build.log || echo "::error::$(tail -c 1500 build.log | tr '\n' ' ')"
             exit 1
           fi
 
