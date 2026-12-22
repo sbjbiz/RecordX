@@ -1,0 +1,70 @@
+# Builds the signed RecordX APK on every push to main and attaches it to the
+# GitHub Release for the version in gradle.properties (v1.0 and so on). A push
+# that keeps the version replaces that release's APK.
+#
+# Two repository secrets are needed:
+#   KEYSTORE_B64       the release keystore, base64-encoded
+#   KEYSTORE_PASSWORD  its password (the key's password is the same)
+# The key's alias is "recordx".
+name: release
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/android-sdk
+      - uses: gradle/actions/setup-gradle@v4
+
+      - name: Keystore
+        id: keystore
+        env:
+          KEYSTORE_B64: ${{ secrets.KEYSTORE_B64 }}
+        run: |
+          if [ -n "$KEYSTORE_B64" ]; then
+            echo "$KEYSTORE_B64" | base64 -d > "$RUNNER_TEMP/release.jks"
+            echo "path=$RUNNER_TEMP/release.jks" >> "$GITHUB_OUTPUT"
+          else
+            echo "::warning::No KEYSTORE_B64 secret: building an unsigned APK, nothing is published."
+          fi
+
+      - name: Build the release APK
+        env:
+          RX_KEYSTORE: ${{ steps.keystore.outputs.path }}
+          RX_KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
+        run: |
+          set -o pipefail
+          if ! ./gradlew assembleRelease 2>&1 | tee build.log; then
+            grep -E '^e: |error:|FAILURE|What went wrong' -A3 build.log | head -40 | while IFS= read -r line; do
+              echo "::error::$line"
+            done
+            exit 1
+          fi
+
+      - name: Publish to the release
+        if: steps.keystore.outputs.path != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          VERSION=$(sed -n 's/^rxVersionName=//p' gradle.properties)
+          TAG="v$VERSION"
+          APK=app/build/outputs/apk/release/app-release.apk
+          test -f "$APK" || { echo "::error::No signed APK at $APK"; ls app/build/outputs/apk/release; exit 1; }
+          cp "$APK" "RecordX-$VERSION.apk"
+          if ! gh release view "$TAG" >/dev/null 2>&1; then
+            gh release create "$TAG" --target "$GITHUB_SHA" --title "RecordX $VERSION" \
+              --notes "Signed APK. Install it and open it. Stealth recording needs a one-time pairing, explained in the README."
+          fi
+          gh release upload "$TAG" "RecordX-$VERSION.apk" --clobber

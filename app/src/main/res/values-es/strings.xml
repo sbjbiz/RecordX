@@ -1,0 +1,464 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RecordX</string>
+
+    <!-- General Common -->
+    <string name="ok">Aceptar</string>
+    <string name="cancel">Cancelar</string>
+    <string name="save">Guardar</string>
+    <string name="delete">Eliminar</string>
+    <string name="close">Cerrar</string>
+    <string name="dismiss">Descartar</string>
+    <string name="done">Listo</string>
+    <string name="back">Atrás</string>
+    <string name="later">Más tarde</string>
+    <string name="confirm">Confirmar</string>
+    <string name="yes">Sí</string>
+    <string name="no">No</string>
+    <string name="refresh">Actualizar</string>
+    <string name="settings">Ajustes</string>
+    <string name="library">Biblioteca</string>
+    <string name="share">Compartir</string>
+    <string name="rename">Renombrar</string>
+    <string name="edit">Editar</string>
+    <string name="all">Todos</string>
+    <string name="videos">Videos</string>
+    <string name="screenshots">Capturas</string>
+    <string name="search">Buscar</string>
+
+    <!-- Language Selector -->
+    <string name="language">Idioma</string>
+    <string name="app_language">Idioma de la aplicación</string>
+    <string name="select_language">Seleccionar idioma</string>
+    <string name="language_subtitle">Elige tu idioma preferido para la interfaz</string>
+    <string name="lang_en">English</string>
+    <string name="lang_es">Español</string>
+    <string name="lang_uk">Українська</string>
+    <string name="lang_ru">Русский</string>
+    <string name="lang_hi">हिन्दी</string>
+
+    <!-- Settings Sections -->
+    <string name="section_storage_safety">ALMACENAMIENTO Y SEGURIDAD</string>
+    <string name="section_video_capture">CAPTURA DE VIDEO</string>
+    <string name="section_audio_voice">AUDIO Y PRIORIDAD DE VOZ</string>
+    <string name="section_recording_controls">CONTROLES DE GRABACIÓN</string>
+    <string name="section_appearance_theme">APARIENCIA Y TEMA</string>
+    <string name="section_stealth_recording">GRABACIÓN OCULTA</string>
+    <string name="section_about">ACERCA DE RECORDX</string>
+
+    <!-- Storage & Safety Settings -->
+    <string name="setting_safe_storage_title">Parada segura por almacenamiento</string>
+    <string name="setting_safe_storage_sub">Detiene la captura automáticamente antes de agotar el espacio</string>
+    <string name="setting_safe_stop_buffer_title">Margen de parada segura</string>
+    <string name="setting_safe_stop_buffer_sub">Margen de almacenamiento para garantizar el guardado correcto</string>
+    <string name="dialog_safe_stop_buffer_title">Límite de parada segura</string>
+    <string name="setting_internal_storage_title">Almacenamiento interno</string>
+    <string name="setting_internal_storage_sub_fmt">%1$s GB libres • %2$s</string>
+    <string name="safe_stop_active">Parada segura activa</string>
+    <string name="safe_stop_off">Parada segura desactivada</string>
+    <string name="percent_used_fmt">%1$d%% Usado</string>
+    <string name="setting_save_location_title">Ubicación de guardado</string>
+    <string name="setting_save_location_sub">Carpeta compartida Movies/RecordX del sistema</string>
+    <string name="save_location_movies">Movies</string>
+    <string name="toast_location_locked">Ubicación fijada a la carpeta estándar Movies/RecordX</string>
+
+    <!-- Video Capture Settings -->
+    <string name="setting_resolution_title">Resolución</string>
+    <string name="setting_resolution_sub">Resolución de video para la captura de pantalla</string>
+    <string name="dialog_select_resolution">Seleccionar resolución</string>
+    <string name="setting_fps_title">Tasa de cuadros (FPS)</string>
+    <string name="setting_fps_sub">Cuadros por segundo para fluidez de movimiento</string>
+    <string name="dialog_select_fps">Seleccionar tasa de cuadros</string>
+    <string name="setting_bitrate_title">Tasa de bits de video</string>
+    <string name="setting_bitrate_sub">Calidad y tasa de bits de codificación de video</string>
+    <string name="dialog_select_bitrate">Seleccionar tasa de bits</string>
+    <string name="setting_orientation_title">Orientación</string>
+    <string name="setting_orientation_sub">Bloqueo o adaptación de la orientación de pantalla</string>
+    <string name="orientation_auto">Automático</string>
+    <string name="orientation_portrait">Vertical</string>
+    <string name="orientation_landscape">Horizontal</string>
+
+    <!-- Audio Settings -->
+    <string name="setting_audio_input_title">Entrada de audio</string>
+    <string name="dialog_select_audio">Seleccionar fuente de audio</string>
+    <string name="audio_sub_mic">Captura de voz por micrófono</string>
+    <string name="audio_sub_system">Audio interno del dispositivo</string>
+    <string name="audio_sub_dual">Micrófono y audio interno con atenuación</string>
+    <string name="audio_sub_none">Pista de audio silenciada</string>
+    <string name="audio_sub_stealth_locked">Sin audio durante la grabación oculta</string>
+    <string name="toast_audio_locked_stealth">El audio está bloqueado en \'Sin audio\' cuando la grabación oculta es la predeterminada</string>
+    <string name="audio_opt_mic">Solo micrófono</string>
+    <string name="audio_opt_system">Solo audio interno</string>
+    <string name="audio_opt_dual">Micrófono + Audio interno (Combinado)</string>
+    <string name="audio_opt_none">Sin audio (Silenciado)</string>
+    <string name="audio_display_mic">Micrófono</string>
+    <string name="audio_display_system">Interno</string>
+    <string name="audio_display_dual">Mic + Interno</string>
+    <string name="audio_display_none">Sin audio</string>
+    <string name="audio_display_muted">Silenciado</string>
+    <string name="setting_voice_priority_title">Prioridad de voz (Atenuación automática)</string>
+    <string name="setting_voice_priority_sub">Baja el sonido del juego al hablar para que los comentarios se escuchen claros</string>
+    <string name="setting_mic_boost_title">Ganancia de micrófono</string>
+    <string name="setting_mic_boost_sub">Preamplificador digital para captura de voz</string>
+    <string name="dialog_mic_boost">Ganancia del micrófono</string>
+    <string name="setting_internal_audio_mix_title">Mezcla de audio interno</string>
+    <string name="setting_internal_audio_mix_sub_dual">Balance de volumen del juego (Se recomiendan auriculares para audio dual)</string>
+    <string name="setting_internal_audio_mix_sub_sys">Balance de volumen del audio del sistema</string>
+    <string name="dialog_internal_audio_mix">Nivel de mezcla de audio interno</string>
+    <string name="setting_vocal_clarity_title">Filtro de claridad vocal</string>
+    <string name="setting_vocal_clarity_sub">Filtro paso alto de 120 Hz para reducir vibraciones del teléfono</string>
+
+    <!-- Recording Controls Settings -->
+    <string name="setting_countdown_title">Cuenta regresiva inicial</string>
+    <string name="setting_countdown_sub">Temporizador de espera antes de comenzar la captura</string>
+    <string name="dialog_select_countdown">Seleccionar cuenta regresiva</string>
+    <string name="countdown_off">Desactivado</string>
+    <string name="setting_shake_stop_title">Agitar para detener</string>
+    <string name="setting_shake_stop_sub">Agita el teléfono con firmeza para finalizar la grabación</string>
+    <string name="setting_screen_off_stop_title">Detener al apagar la pantalla</string>
+    <string name="setting_screen_off_stop_sub">Finalizar cualquier grabación cuando la pantalla se apague o bloquee</string>
+    <string name="setting_keep_screen_awake_title">Mantener pantalla encendida</string>
+    <string name="setting_keep_screen_awake_sub">Evita que la pantalla se apague o bloquee durante la grabación o cuenta regresiva</string>
+    <string name="setting_status_bar_pill_title">Píldora en barra de estado</string>
+    <string name="setting_status_bar_pill_sub">Muestra la cuenta regresiva y grabación en la barra de estado y Now Bar en dispositivos compatibles</string>
+    <string name="notif_countdown_title_fmt">Iniciando en %1$ds…</string>
+    <string name="notif_countdown_sub">La grabación de pantalla comenzará en breve</string>
+    <string name="notif_action_cancel">Cancelar</string>
+    <string name="toast_notif_permission_fallback">Notificaciones desactivadas. Controles flotantes habilitados como alternativa para detener la grabación.</string>
+    <string name="toast_stealth_notif_fallback">Notificaciones desactivadas. Grabación oculta activa; detenla desde RecordX o Ajustes rápidos.</string>
+    <string name="toast_notif_denied_warning">Permiso de notificaciones denegado. Los controles y la píldora no aparecerán en la barra de estado.</string>
+    <string name="setting_status_bar_pill_perm_warning">Las notificaciones están desactivadas. Toca aquí para habilitar el permiso en Ajustes.</string>
+    <string name="setting_floating_controls_title">Controles flotantes</string>
+    <string name="setting_floating_controls_sub">Burbuja superpuesta con controles rápidos</string>
+    <string name="dialog_floating_ball">Burbuja de control flotante</string>
+    <string name="floating_hide_always">Ocultar siempre</string>
+    <string name="floating_while_recording">Solo durante la grabación</string>
+    <string name="floating_always">Todo el tiempo (acceso rápido)</string>
+    <string name="floating_status_hidden">Oculto</string>
+    <string name="floating_status_always">Siempre activo</string>
+    <string name="floating_status_recording">Grabando</string>
+    <string name="setting_hide_ball_rec_title">Ocultar burbuja al grabar</string>
+    <string name="setting_hide_ball_rec_sub">Oculta automáticamente los controles flotantes mientras se graba</string>
+    <string name="toast_overlay_permission_ball">Se requiere permiso para mostrar la burbuja de control flotante</string>
+    <string name="toast_allow_overlay">Permite \'Mostrar sobre otras apps\' para ver la burbuja flotante</string>
+    <string name="setting_qs_tile_title">Mosaico de ajustes rápidos</string>
+    <string name="setting_qs_tile_sub">Añade el mosaico de RecordX al panel de ajustes rápidos</string>
+    <string name="qs_tile_add_btn">Añadir</string>
+    <string name="toast_tile_added">¡Mosaico de RecordX añadido a los Ajustes Rápidos!</string>
+    <string name="toast_tile_manual_guide">Desliza la barra de notificaciones dos veces, toca el icono del lápiz y arrastra RecordX a los mosaicos activos.</string>
+
+    <!-- Appearance & Theme Settings -->
+    <string name="setting_theme_mode_title">Tema de la app</string>
+    <string name="setting_theme_mode_sub">Oscuro, claro o predeterminado</string>
+    <string name="dialog_select_theme">Seleccionar tema</string>
+    <string name="theme_light">Modo claro</string>
+    <string name="theme_dark">Modo oscuro</string>
+    <string name="theme_system">Predeterminado</string>
+    <string name="theme_dynamic">Fondo dinámico</string>
+
+    <!-- Stealth Recording Settings -->
+    <string name="setting_stealth_rec_title">Grabación oculta</string>
+    <string name="setting_stealth_rec_sub">Captura indetectable en segundo plano para aplicaciones protegidas</string>
+    <string name="setting_wireless_adb_title">Vinculación ADB inalámbrica</string>
+    <string name="setting_wireless_adb_sub_paired">Dispositivo vinculado y listo para grabación oculta</string>
+    <string name="setting_wireless_adb_sub_unpaired">Vincula el dispositivo mediante depuración inalámbrica</string>
+    <string name="badge_paired">Vinculado</string>
+    <string name="badge_set_up">Configurar</string>
+    <string name="setting_default_engine_title">Motor predeterminado</string>
+    <string name="setting_default_engine_sub">Motor utilizado por el botón de grabación principal</string>
+    <string name="dialog_default_recording_mode">Modo de grabación predeterminado</string>
+    <string name="mode_mediaprojection">MediaProjection (Estándar)</string>
+    <string name="mode_stealth">Solo oculta</string>
+    <string name="mode_ask">Preguntar siempre</string>
+    <string name="mode_display_stealth">Oculta</string>
+    <string name="mode_display_prompt">Preguntar</string>
+    <string name="mode_display_standard">Estándar</string>
+    <string name="setting_swap_cards_title">Intercambiar tarjetas de inicio</string>
+    <string name="setting_swap_cards_sub">Establece la Grabación Oculta como tarjeta principal y la estándar como secundaria</string>
+    <string name="setting_stealth_rules_title">Detalles y reglas de modo oculto</string>
+    <string name="setting_stealth_rules_sub">Toca para consultar las limitaciones del modo oculto</string>
+    <string name="badge_stealth">Oculta</string>
+
+    <!-- About Settings -->
+    <string name="setting_about_app_title">RecordX Recorder</string>
+    <string name="setting_about_app_sub_fmt">Versión %1$s • Grabación de pantalla Pro</string>
+    <string name="setting_check_updates_title">Buscar actualizaciones</string>
+    <string name="setting_check_updates_sub_idle">Consultar versiones en GitHub</string>
+    <string name="setting_check_updates_sub_checking">Conectando con GitHub...</string>
+    <string name="status_checking">Buscando...</string>
+    <string name="toast_update_latest_fmt">¡Estás al día! RecordX v%1$s es la versión más reciente.</string>
+    <string name="toast_update_error_fmt">No se pudo buscar actualizaciones: %1$s</string>
+    <string name="setting_auto_check_updates_title">Buscar actualizaciones automáticamente</string>
+    <string name="setting_auto_check_updates_sub">Comprobar nuevos lanzamientos en GitHub al iniciar la app</string>
+    <string name="setting_refresh_rate_title">Tasa de refresco de pantalla</string>
+    <string name="setting_refresh_rate_sub_fmt">El panel admite hasta %1$d Hz</string>
+
+    <!-- ADB Pairing Dialog -->
+    <string name="adb_pairing_dialog_title">Vinculación ADB inalámbrica</string>
+    <string name="adb_pairing_step_header">Instrucciones de vinculación:</string>
+    <string name="adb_pairing_step1">1. Ve a Ajustes &gt; Sistema &gt; Opciones para desarrolladores &gt; Depuración inalámbrica.</string>
+    <string name="adb_pairing_step2">2. Toca \'Vincular dispositivo con código de vinculación\'.</string>
+    <string name="adb_pairing_step3">3. Ingresa el código de 6 dígitos y el puerto mostrado en esa pantalla a continuación.</string>
+    <string name="adb_pairing_port_label">Puerto de vinculación</string>
+    <string name="adb_pairing_code_label">Código de vinculación de 6 dígitos</string>
+    <string name="adb_pairing_btn">Vincular dispositivo</string>
+    <string name="adb_pairing_status_pairing">Vinculando...</string>
+    <string name="adb_pairing_success">¡Vinculado correctamente!</string>
+    <string name="adb_pairing_failed_fmt">Error de vinculación: %1$s</string>
+    <string name="adb_pairing_missing_fields">Ingresa tanto el puerto como el código de 6 dígitos.</string>
+    <string name="adb_pairing_already_paired">ADB inalámbrico está vinculado y listo.</string>
+    <string name="adb_unpair_btn">Desvincular</string>
+
+    <!-- ADB Limitations Dialog -->
+    <string name="adb_rules_title">Reglas y limitaciones del modo oculto</string>
+    <string name="adb_rules_subtitle">Pautas importantes para una captura indetectable</string>
+    <string name="adb_rules_audio_title">Sin captura de audio</string>
+    <string name="adb_rules_audio_desc">El binario interno screenrecord de Android no captura audio. Las grabaciones ocultas son solo de video.</string>
+    <string name="adb_rules_orientation_title">Orientación fija</string>
+    <string name="adb_rules_orientation_desc">La rotación durante la captura no es compatible con ADB. Graba en la orientación inicial.</string>
+    <string name="adb_rules_reboot_title">La vinculación se reinicia al reiniciar</string>
+    <string name="adb_rules_reboot_desc">Los puertos de depuración inalámbrica cambian al reiniciar el teléfono. Deberás volver a vincular.</string>
+    <string name="adb_rules_wifi_title">Se requiere conexión Wi-Fi</string>
+    <string name="adb_rules_wifi_desc">La depuración inalámbrica necesita una conexión Wi-Fi activa en el dispositivo.</string>
+    <string name="adb_rules_understand">Entendido</string>
+    <string name="adb_rules_enable_btn">Activar grabación oculta</string>
+
+    <!-- Home Screen -->
+    <string name="home_ready_to_record">Listo para grabar</string>
+    <string name="home_recording_screen">Grabando pantalla...</string>
+    <string name="home_ready_for_stealth">Listo para modo oculto</string>
+    <string name="home_stealth_recording">Grabación oculta activa...</string>
+    <string name="home_record_btn">Grabar</string>
+    <string name="home_recording_btn">Grabando</string>
+    <string name="home_tap_to_start">Toca para iniciar captura</string>
+    <string name="home_tap_to_stop">Toca para detener captura</string>
+    <string name="home_rec_badge">REC</string>
+    <string name="home_stealth_title">Grabación oculta</string>
+    <string name="home_stealth_sub">Captura indetectable para aplicaciones protegidas</string>
+    <string name="home_standard_title">Captura estándar</string>
+    <string name="home_standard_sub">Grabación mediante MediaProjection</string>
+    <string name="home_start_stealth">Iniciar oculta</string>
+    <string name="home_stop_stealth">Detener oculta</string>
+    <string name="home_pair_adb">Vincular ADB</string>
+    <string name="home_unpaired">No vinculado</string>
+    <string name="home_take_screenshot">Captura</string>
+    <string name="home_trim_video">Editor</string>
+    <string name="home_recent_recordings">Grabaciones recientes</string>
+    <string name="home_view_all">Ver todo</string>
+    <string name="home_no_recordings">No hay grabaciones todavía</string>
+    <string name="home_no_recordings_sub">Tus grabaciones y capturas de pantalla aparecerán aquí</string>
+    <string name="home_storage_info_fmt">%1$s GB Libres • %2$d%% Usado</string>
+    <string name="home_toast_finalizing">Finalizando grabación, por favor espera...</string>
+    <string name="home_toast_refreshed_fmt">Biblioteca actualizada (%1$d elementos)</string>
+    <string name="home_toast_stealth_not_paired">La grabación oculta no está vinculada. Completa la configuración primero.</string>
+    <string name="home_toast_stealth_error_fmt">No se pudo iniciar la grabación oculta: %1$s</string>
+
+    <!-- Gallery / Library Screen -->
+    <string name="library_title">Biblioteca</string>
+    <string name="library_all">Todos</string>
+    <string name="library_videos">Videos</string>
+    <string name="library_screenshots">Capturas</string>
+    <string name="library_no_items">No hay grabaciones todavía</string>
+    <string name="library_no_items_sub">Realiza tu primera grabación de pantalla para verla aquí</string>
+    <string name="library_delete_dialog_title">Eliminar grabación</string>
+    <string name="library_delete_dialog_msg">¿Estás seguro de que deseas eliminar este elemento permanentemente?</string>
+    <string name="library_rename_dialog_title">Renombrar archivo</string>
+    <string name="library_rename_label">Nuevo nombre de archivo</string>
+    <string name="library_rename_success">Renombrado correctamente</string>
+    <string name="library_rename_failed">Error al renombrar el archivo</string>
+    <string name="library_deleted_success">Grabación eliminada</string>
+
+    <!-- Video Trimmer Screen -->
+    <string name="trimmer_title">Editor de video</string>
+    <string name="trimmer_mode_trim">Recortar video</string>
+    <string name="trimmer_mode_delete">Eliminar segmento</string>
+    <string name="trimmer_mode_split">Dividir video</string>
+    <string name="trimmer_no_video">Selecciona un video para editar</string>
+    <string name="trimmer_no_video_sub">Elige un video de tu biblioteca para recortar bordes, cortar fragmentos o dividir en partes.</string>
+    <string name="trimmer_open_file">Abrir archivo de video</string>
+    <string name="trimmer_save_changes">Guardar</string>
+    <string name="trimmer_export">Exportar video</string>
+    <string name="trimmer_play">Reproducir</string>
+    <string name="trimmer_pause">Pausar</string>
+    <string name="trimmer_reset">Restablecer</string>
+    <string name="trimmer_start_time">Inicio: %1$s</string>
+    <string name="trimmer_end_time">Fin: %1$s</string>
+    <string name="trimmer_duration">Duración: %1$s</string>
+    <string name="trimmer_toast_min_duration">La selección debe ser de al menos 0.5 segundos</string>
+    <string name="trimmer_toast_trim_saved">¡Video recortado guardado!</string>
+    <string name="trimmer_toast_trim_failed_fmt">Error al recortar: %1$s</string>
+    <string name="trimmer_toast_delete_min">El segmento a eliminar debe durar al menos 0.5 segundos</string>
+    <string name="trimmer_toast_delete_saved">¡Segmento eliminado y guardado!</string>
+    <string name="trimmer_toast_delete_failed_fmt">Error al eliminar: %1$s</string>
+    <string name="trimmer_toast_split_start_min">El punto de división debe estar al menos a 0.5s del inicio</string>
+    <string name="trimmer_toast_split_end_min">El punto de división debe estar al menos a 0.5s del final</string>
+    <string name="trimmer_toast_split_saved">¡Dividido en Parte 1 y Parte 2 guardado!</string>
+    <string name="trimmer_toast_split_failed_fmt">Error al dividir: %1$s</string>
+    <string name="trimmer_toast_split_at_fmt">Video dividido en %1$s</string>
+    <string name="trimmer_toast_split_boundary">No se puede dividir tan cerca de los límites del segmento</string>
+    <string name="trimmer_toast_select_segment">Por favor selecciona un segmento primero</string>
+    <string name="trimmer_toast_all_deleted">No se puede guardar con todos los segmentos eliminados</string>
+    <string name="trimmer_toast_edited_saved">¡Video editado y guardado correctamente!</string>
+    <string name="trimmer_toast_export_failed_fmt">Error al exportar: %1$s</string>
+
+    <!-- Update Dialog -->
+    <string name="update_dialog_title">Actualización de RecordX</string>
+    <string name="update_dialog_current_fmt">Actual: v%1$s • Lanzamiento de GitHub</string>
+    <string name="update_dialog_download_btn">Descargar actualización de RecordX (APK)</string>
+    <string name="update_dialog_github_btn">Ver en GitHub</string>
+    <string name="update_dialog_later_btn">Más tarde</string>
+
+    <!-- Notifications & Services -->
+    <string name="notif_title_recorder">RecordX Recorder</string>
+    <string name="notif_status_recording">Grabando pantalla...</string>
+    <string name="notif_status_paused">Grabación en pausa</string>
+    <string name="notif_status_floating">Burbuja flotante activa • Toca para abrir</string>
+    <string name="notif_action_pause">Pausar</string>
+    <string name="notif_action_resume">Reanudar</string>
+    <string name="notif_action_stop">Detener</string>
+    <string name="notif_action_exit">Salir</string>
+    <string name="notif_action_hide_ball">Ocultar burbuja</string>
+    <string name="notif_title_stealth">RecordX — Grabación oculta</string>
+    <string name="notif_status_stealth">Grabación oculta en curso</string>
+    <string name="notif_channel_name">Servicio de grabación de pantalla</string>
+    <string name="notif_channel_desc">Muestra la notificación activa de grabación con controles</string>
+    <string name="toast_permission_denied">Permiso de captura de pantalla denegado</string>
+    <string name="toast_overlay_required">Se requiere permiso de superposición para los controles flotantes</string>
+    <string name="toast_video_deleted">Video eliminado correctamente</string>
+
+    <!-- Additional Screen Strings -->
+    <string name="discard_changes_title">¿Descartar cambios?</string>
+    <string name="discard_changes_msg">Tienes ediciones sin guardar. ¿Seguro que quieres descartarlas y salir?</string>
+    <string name="discard">Descartar</string>
+    <string name="split_here">Dividir aquí</string>
+    <string name="restore_part">Restaurar parte</string>
+    <string name="delete_part">Eliminar parte</string>
+    <string name="keep_app_open">Mantén RecordX abierto</string>
+    <string name="choose_from_device">Elegir del dispositivo</string>
+    <string name="browse_internal_storage">Explorar archivos del almacenamiento interno</string>
+    <string name="recent_captures">Capturas recientes</string>
+    <string name="no_recordings_available">No hay grabaciones disponibles</string>
+    <string name="start_pairing_helper">Iniciar asistente de vinculación</string>
+    <string name="open_developer_settings">Abrir opciones de desarrollador</string>
+    <string name="listening_pairing_dialog">Esperando diálogo de vinculación…</string>
+    <string name="tap_pair_device_code">Toca \'Vincular dispositivo con código de vinculación\' en Depuración inalámbrica</string>
+    <string name="pairing_complete">Vinculación completada</string>
+    <string name="device_paired_stealth">El dispositivo está vinculado y listo para grabación oculta.</string>
+    <string name="available_space">Espacio disponible</string>
+    <string name="auto_rotate">Rotación automática</string>
+    <string name="fps_video_fmt">%1$d FPS Vídeo</string>
+    <string name="finalizing_recording">Finalizando y guardando grabación...</string>
+    <string name="merging_audio_gallery">Combinando audio y añadiendo a la galería</string>
+    <string name="no_recordings_tap_refresh">No hay grabaciones visibles. Toca para actualizar</string>
+    <string name="stealth_rules_bypass">Evita la detección de captura en Snapchat, Instagram y aplicaciones bancarias sin generar alertas.</string>
+    <string name="stealth_rule_3min">Límite de sesión de 3 minutos</string>
+    <string name="stealth_rule_3min_desc">Android limita las sesiones de screenrecord a 3 minutos. RecordX se reinicia automáticamente en segmentos.</string>
+    <string name="stealth_rule_wireless">Vinculación inalámbrica única</string>
+    <string name="stealth_rule_wireless_desc">Requiere vinculación de depuración inalámbrica una sola vez en Android 11+.</string>
+    <string name="got_it">Entendido</string>
+    <string name="enable">Activar</string>
+    <string name="edit_video">Editar vídeo</string>
+    <string name="save_video">Guardar vídeo</string>
+    <string name="quick_tools">Herramientas rápidas</string>
+
+    <string name="adb_pairing_dialog_stealth_setup">Configuración de grabación oculta</string>
+    <string name="adb_status_connected_ready">Estado: Conectado y listo</string>
+    <string name="adb_status_paired_needs_connect">Estado: Vinculado (requiere conexión)</string>
+    <string name="adb_status_onetime_pairing">Vinculación inalámbrica única</string>
+    <string name="adb_tab_quick_notification">Notificación rápida</string>
+    <string name="adb_tab_manual_port">Entrada manual / Puerto</string>
+    <string name="adb_pair_notification_hint">Empareja fácilmente usando la respuesta de notificación de Android:</string>
+    <string name="adb_step1_launch_title">Iniciar depuración inalámbrica</string>
+    <string name="adb_step1_launch_desc">Toca \'Iniciar asistente de emparejamiento\' abajo. RecordX abrirá Opciones de desarrollador.</string>
+    <string name="adb_step2_pair_code_title">Toca \'Vincular dispositivo con código de vinculación\'</string>
+    <string name="adb_step2_pair_code_desc">Activa Depuración inalámbrica y toca para ver el código de 6 dígitos.</string>
+    <string name="adb_step3_reply_title">Responde en la notificación de RecordX</string>
+    <string name="adb_step3_reply_desc">Despliega la barra de notificaciones, toca Responder, escribe el código de 6 dígitos y envíalo.</string>
+    <string name="stop">Detener</string>
+    <string name="adb_manual_step1_title">Paso 1: Emparejar con el dispositivo</string>
+    <string name="adb_manual_step1_desc">Desde Depuración inalámbrica → \'Vincular dispositivo con código\':\n(Consejo: mantén el diálogo abierto en pantalla dividida para que el puerto siga activo)</string>
+    <string name="adb_device_ip_label">Dirección IP del dispositivo</string>
+    <string name="adb_manual_step2_title">Paso 2: Conectar al puerto</string>
+    <string name="adb_manual_step2_desc">Puerto principal mostrado en Depuración inalámbrica (ej. 41927) o en blanco para Automático:</string>
+    <string name="adb_connect_port_label">Puerto de conexión (opcional)</string>
+    <string name="adb_connect_btn">Conectar</string>
+    <string name="adb_err_invalid_port">Introduce un puerto de emparejamiento válido de 5 dígitos</string>
+    <string name="adb_err_invalid_code">Introduce el código de emparejamiento de 6 dígitos</string>
+    <string name="adb_success_paired_now_connect">¡Emparejamiento exitoso! Ahora conéctate abajo.</string>
+    <string name="adb_success_connected">¡Conectado! La grabación oculta está lista.</string>
+    <string name="adb_err_connect_failed">Error de conexión</string>
+    <string name="stealth_enable_title">Habilitar grabación oculta</string>
+    <string name="stealth_review_desc">Revisa los detalles importantes antes de habilitar</string>
+    <string name="stealth_features_limitations">Funciones y limitaciones</string>
+    <string name="fully_undetectable">Totalmente indetectable</string>
+    <string name="keep_editing">Seguir editando</string>
+    <string name="trimmer_hint_timeline">Toca la línea de tiempo para seleccionar partes, luego divide o elimina/restaura</string>
+    <string name="trimmer_sel_start">Inicio seleccionado</string>
+    <string name="trimmer_sel_duration">Duración seleccionada</string>
+    <string name="trimmer_sel_end">Fin seleccionado</string>
+    <string name="trimmer_start">Inicio</string>
+    <string name="trimmer_end">Fin</string>
+    <string name="trimmer_duration_label">Duración</string>
+    <string name="trimmer_deleted_tag">ELIMINADO</string>
+
+    <!-- Services, Tiles & Toasts -->
+    <string name="toast_recording_stopped">Grabación detenida</string>
+    <string name="toast_recording_started">Grabación iniciada</string>
+    <string name="toast_screenshot_saved">Captura guardada en Pictures/RecordX</string>
+    <string name="toast_stealth_start_failed">Error al iniciar servicio oculto: %1$s</string>
+    <string name="toast_stealth_connect_failed">No se pudo conectar a ADB inalámbrico. Asegúrate de activar la Depuración inalámbrica en Opciones de desarrollador.</string>
+    <string name="toast_stealth_no_video">La grabación oculta finalizó sin guardar vídeo</string>
+    <string name="toast_stealth_error_fmt">Error de captura oculta: %1$s</string>
+    <string name="toast_browser_error">No se pudo abrir el navegador: %1$s</string>
+    <string name="tile_stop_stealth">Detener grabación oculta</string>
+    <string name="tile_stop_recording">Detener grabación</string>
+    <string name="tile_stealth_recording">Grabando de forma oculta…</string>
+    <string name="adb_pairing_notif_waiting_title">RecordX: Esperando diálogo de vinculación</string>
+    <string name="adb_pairing_notif_waiting_sub">En Opciones de desarrollador, toca \'Vincular dispositivo con código\'</string>
+    <string name="adb_pairing_notif_ready_title">RecordX: Introduce el código de vinculación</string>
+    <string name="adb_pairing_notif_ready_sub_fmt">Puerto %1$d encontrado. Toca Responder e introduce el código de 6 dígitos mostrado en pantalla.</string>
+    <string name="adb_pairing_notif_pairing_title">RecordX: Vinculando con el dispositivo…</string>
+    <string name="adb_pairing_notif_pairing_sub">Autenticando con el servicio de depuración inalámbrica…</string>
+    <string name="adb_pairing_notif_failed_title">RecordX: Error de vinculación</string>
+    <string name="adb_pairing_notif_failed_sub">Vinculación fallida. Toca Reintentar con un código nuevo.</string>
+    <string name="reply">Responder</string>
+    <string name="retry">Reintentar</string>
+    <string name="adb_port_auto_placeholder">ej. 41927 o vacío para auto</string>
+    <string name="toast_shake_detected">¡Agitación detectada! Deteniendo…</string>
+    <string name="toast_storage_critically_low_fmt">¡El almacenamiento es críticamente bajo (%1$d MB libres)! Se requieren al menos %2$d MB para grabar con seguridad.</string>
+    <string name="toast_storage_almost_full_fmt">¡El almacenamiento está casi lleno (quedan %1$d MB)! Grabación detenida automáticamente y guardada con seguridad.</string>
+    <string name="toast_storage_safeguard_reason">Protección de almacenamiento lleno: ¡Grabación guardada con seguridad!</string>
+    <string name="toast_record_start_failed_fmt">Error al iniciar la grabación: %1$s</string>
+    <string name="toast_mic_not_active">El micrófono no está activo en este modo de grabación</string>
+    <string name="toast_mic_muted">Micrófono silenciado</string>
+    <string name="toast_mic_unmuted">Micrófono activado</string>
+    <string name="toast_stealth_not_ready">La conexión de grabación oculta no está lista. Vuelve a vincular en Ajustes.</string>
+    <string name="adb_pairing_notif_success_title">¡RecordX Oculto vinculado con éxito!</string>
+    <string name="adb_pairing_notif_success_sub">Toca para abrir RecordX. La grabación oculta ya está lista.</string>
+    <string name="adb_pairing_notif_success_toast">¡RecordX vinculado con éxito!</string>
+    <string name="adb_pairing_code_label_short">Código de 6 dígitos</string>
+    <string name="toast_mic_init_failed">No se pudo inicializar el micrófono; verifica los permisos de la app.</string>
+    <string name="toast_mic_unavailable_internal_only">Micrófono no disponible. Grabando solo audio interno.</string>
+    <string name="toast_internal_audio_android10">La captura de audio interno requiere Android 10 o posterior.</string>
+    <string name="adb_pairing_port_placeholder">ej. 33625</string>
+
+    <!-- Diagnostics & Logs Export -->
+    <string name="section_diagnostics">DIAGNÓSTICO Y REGISTROS</string>
+    <string name="setting_export_logs_title">Exportar registros de diagnóstico (log.txt)</string>
+    <string name="setting_export_logs_sub">Generar y compartir log.txt para diagnosticar errores de orientación</string>
+    <string name="toast_exporting_logs">Generando log.txt de diagnóstico…</string>
+    <string name="toast_logs_ready">Registro de diagnóstico listo para compartir</string>
+    <string name="toast_logs_failed">Error al exportar registros: %1$s</string>
+
+    <!-- ADB Continuous Recording & Auto-Merge -->
+    <string name="setting_adb_auto_merge_title">Continuar tras 3 min y combinar</string>
+    <string name="setting_adb_auto_merge_sub">Supera el límite de 3 minutos de Android. Inicia el siguiente fragmento sin interrupción y combina las partes en un único video.</string>
+    <string name="setting_adb_record_speaker_title">Grabar audio del altavoz</string>
+    <string name="setting_adb_record_speaker_sub">Captura el audio de juegos y aplicaciones que sale por los altavoces con reducción de ruido y amplificación. Sin diálogos de permiso.</string>
+    <string name="toast_adb_merging">RecordX está combinando las grabaciones en un solo archivo...</string>
+    <string name="toast_adb_merged_success">Grabaciones combinadas y guardadas correctamente</string>
+    <string name="toast_adb_merge_fallback">Error al combinar; se guardaron las partes individuales</string>
+    <string name="notif_saving_progress">Finalizando y guardando video en la galería…</string>
+    <string name="notif_merging_progress_fmt">Combinando %1$d partes de grabación en un solo video…</string>
+    <string name="adb_pairing_not_found">No se encontró el diálogo de vinculación. Activa la depuración inalámbrica, mantén el Wi-Fi y deja abierto \'Vincular dispositivo con código\'.</string>
+</resources>
