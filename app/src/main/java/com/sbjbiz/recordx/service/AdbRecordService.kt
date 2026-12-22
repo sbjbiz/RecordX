@@ -268,8 +268,8 @@ class AdbRecordService : LifecycleService() {
                     return@launch
                 }
 
-                var mgr = AdbManager.manager
-                if (mgr == null) {
+                val firstConnection = AdbManager.manager
+                if (firstConnection == null) {
                     showToast(getString(R.string.toast_stealth_not_ready))
                     return@launch
                 }
@@ -345,6 +345,7 @@ class AdbRecordService : LifecycleService() {
 
                 DebugLogger.i(TAG, "Adb recording started: autoMerge=$adbAutoMerge, recordAudio=$recordAudio, safeStorageStop=$safeStorageStop, thresholdMb=$safeStorageThresholdMb")
 
+                var mgr: io.github.muntashirakon.adb.AbsAdbConnectionManager = firstConnection
                 var needsNewConnection = false
                 while (!userStopRequested) {
                     // Safe storage check before recording each segment
